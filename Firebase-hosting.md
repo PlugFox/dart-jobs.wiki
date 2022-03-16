@@ -5,7 +5,7 @@ Serve
 ```bash
 firebase login
 cd build/web
-firebase serve --project "dart-job"
+firebase serve --only hosting -p 80 --project "dart-job"
 ```
 
 Develop preview
